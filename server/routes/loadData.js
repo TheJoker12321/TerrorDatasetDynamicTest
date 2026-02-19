@@ -21,8 +21,7 @@ load.get('/', async (req, res) => {
         newData.push(objData[0])
 
     }
-    console.log(newData);
-    console.log(result.length);
+
     res.status(200).json({
 
         result: newData
